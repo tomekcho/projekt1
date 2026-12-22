@@ -1,0 +1,2 @@
+C:\Users\Tomek\Desktop\tydzien3\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r2\mingw64\bin\g++ -c main.cpp Game.cpp Menu.cpp Paletka.cpp Pilka.cpp GameState.cpp -I"C:\Users\Tomek\Desktop\tydzien3\SFML-3.1.0-windows-gcc-14.2.0-mingw-64-bit\SFML-3.1.0\include"
+C:\Users\Tomek\Desktop\tydzien3\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r2\mingw64\bin\g++ main.o Game.o Menu.o Paletka.o Pilka.o GameState.o -o sfml-app -L"C:\Users\Tomek\Desktop\tydzien3\SFML-3.1.0-windows-gcc-14.2.0-mingw-64-bit\SFML-3.1.0\lib" -lsfml-graphics -lsfml-window -lsfml-system
